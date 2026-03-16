@@ -55,7 +55,6 @@
   "downloadLink": "link-to-file",
   "screenshotsCount": 3,
   "primaryColor": "# ثيم صفحه التحميل",
-  "featuresCount": 1,
   "features": [
     {
       "icon": "fa-solid fa-star",
