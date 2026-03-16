@@ -128,25 +128,16 @@ function initMobilePage(currentApp) {
 
     // 4. تعبئة مميزات التطبيق 
     const featuresGrid = document.getElementById('featuresGrid');
-    const featuresCount = currentApp.featuresCount || 3;
+    const featuresCount = currentApp.features ? currentApp.features.length : 0;
     featuresGrid.innerHTML = '';
     for (let i = 0; i < featuresCount; i++) {
         const feature = currentApp.features[i];
         const featureDiv = document.createElement('div');
         featureDiv.className = 'feature-card';
-        if (feature) {
-            
-            featureDiv.innerHTML = `
+        featureDiv.innerHTML = `
                 <h3><i class="${feature.icon} feature-icon"></i>${feature.title}</h3>
                 <p>${feature.desc}</p>
             `;
-        }
-        else {
-            featureDiv.innerHTML = `
-                <h3><i class="fa-solid fa-star feature-icon"></i>ميزة قادمة</h3>
-                <p>سيتم إضافة المزيد من الميزات قريباً.</p>
-            `;
-        }
         featuresGrid.appendChild(featureDiv);
     }
 }

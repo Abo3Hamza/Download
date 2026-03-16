@@ -1,12 +1,11 @@
 [
-   {
+  {
     "name": "DVLD - Driving License Management",
     "type": "desktop",
     "description": "المنظومة المتكاملة لإدارة تراخيص القيادة والمركبات؛ صُممت بأعلى معايير الدقة لتنظيم ورقمنة كافة عمليات منح التراخيص. يوفر النظام بيئة عمل احترافية لإدارة الطلبات، إجراء الاختبارات (البصرية، النظرية، والعملية)، وإصدار الرخص بمختلف فئاتها السبع، مع ضمان الامتثال التام للمعايير القانونية والسلامة المرورية.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/DVLD/desktop.exe",
     "screenshotsCount": 5,
-    "featuresCount": 5,
-    "primaryColor": "#2D2D30",
+    "primaryColor": "#2196F3",
     "features": [
       {
         "icon": "fa-solid fa-id-card",
@@ -34,14 +33,13 @@
         "desc": "أدوات رقابية صارمة تضمن عدم إصدار أي رخصة إلا بعد استيفاء كافة المتطلبات القانونية والفحوصات الطبية المقررة."
       }
     ]
-},
+  },
   {
     "name": "Crypto Messenger",
     "type": "android",
     "description": "أداتك الشخصية لتشفير النصوص والملفات بأقصى درجات الحماية. اكتب رسالتك، قم بتشفيرها، ثم شارك الكود المشفر عبر واتساب أو ماسنجر بأمان تام. لا يمكن لأحد قراءة الرسالة إلا من يملك التطبيق ومفتاح فك التشفير.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/Crypto_Messenger/android.apk",
     "screenshotsCount": 4,
-    "featuresCount": 4,
     "primaryColor": "#1E88E5",
     "features": [
       {
@@ -72,7 +70,6 @@
     "description": "لعبة الثعبان الكلاسيكية مع رسومات محسنة وتجربة لعب سلسة على الكمبيوتر.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/Snake_Game/desktop.exe",
     "screenshotsCount": 3,
-    "featuresCount": 4,
     "primaryColor": "#4CAF50",
     "features": [
       {
@@ -103,7 +100,6 @@
     "description": "نسخة خفيفة ومحسنة من يوتيوب، تمنحك تجربة مشاهدة سلسة وتعمل كتطبيق مستقل بعيداً عن تعقيدات المتصفح.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/YouTube_Web/android.apk",
     "screenshotsCount": 4,
-    "featuresCount": 3,
     "primaryColor": "#FF0000",
     "features": [
       {
@@ -129,7 +125,6 @@
     "description": "آلة حاسبة ذكية بتصميم عصري وألوان مريحة للعين، تدعم العمليات الحسابية اليومية بدقة وسرعة.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/Simple_Calculator/android.apk",
     "screenshotsCount": 3,
-    "featuresCount": 3,
     "primaryColor": "#607D8B",
     "features": [
       {
@@ -155,7 +150,6 @@
     "description": "مكتبة ألعاب ضخمة في تطبيق واحد! استمتع بمجموعة متنوعة من الألعاب الخفيفة والممتعة دون الحاجة لتحميل كل لعبة على حدة.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/Online_Games/android.apk",
     "screenshotsCount": 4,
-    "featuresCount": 4,
     "primaryColor": "#9C27B0",
     "features": [
       {
@@ -186,7 +180,6 @@
     "description": "مسبحة إلكترونية ذكية تساعدك على ذكر الله في أي وقت ومكان، مع ميزة حفظ العدد والاهتزاز للتنبيه.",
     "downloadLink": "https://github.com/Abo3Hamza/Download/releases/download/Tasbih/android.apk",
     "screenshotsCount": 5,
-    "featuresCount": 3,
     "primaryColor": "#009688",
     "features": [
       {
